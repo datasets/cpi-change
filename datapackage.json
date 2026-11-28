@@ -79,5 +79,7 @@
         ]
       }
     }
-  ]
+  ],
+  "status": "monitored",
+  "upkeep": {"mode": "living", "refresh": "annual", "workflow": ".github/workflows/actions.yml"}
 }

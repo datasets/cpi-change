@@ -50,6 +50,7 @@ All food,2021,3.9
 All food,2022,9.9
 All food,2023,5.8
 All food,2024,2.3
+All food,2025,2.9
 Food away from home,1974,12.7
 Food away from home,1975,9.4
 Food away from home,1976,6.8
@@ -101,6 +102,7 @@ Food away from home,2021,4.5
 Food away from home,2022,7.7
 Food away from home,2023,7.1
 Food away from home,2024,4.1
+Food away from home,2025,3.8
 Food at home,1974,14.9
 Food at home,1975,8.2
 Food at home,1976,2.1
@@ -152,6 +154,7 @@ Food at home,2021,3.5
 Food at home,2022,11.4
 Food at home,2023,5
 Food at home,2024,1.2
+Food at home,2025,2.3
 "Meats, poultry, and fish",1974,2.2
 "Meats, poultry, and fish",1975,8.5
 "Meats, poultry, and fish",1976,0.9
@@ -203,6 +206,7 @@ Food at home,2024,1.2
 "Meats, poultry, and fish",2022,9.6
 "Meats, poultry, and fish",2023,2
 "Meats, poultry, and fish",2024,1.7
+"Meats, poultry, and fish",2025,4.7
 Meats,1974,1.8
 Meats,1975,8.5
 Meats,1976,0.2
@@ -254,6 +258,7 @@ Meats,2021,7.7
 Meats,2022,8.2
 Meats,2023,2.1
 Meats,2024,2.8
+Meats,2025,6.3
 Beef and veal,1974,2.9
 Beef and veal,1975,1
 Beef and veal,1976,-3.2
@@ -305,6 +310,7 @@ Beef and veal,2021,9.3
 Beef and veal,2022,5.3
 Beef and veal,2023,3.6
 Beef and veal,2024,5.4
+Beef and veal,2025,11.6
 Pork,1974,-0.5
 Pork,1975,22.4
 Pork,1976,1.3
@@ -356,6 +362,7 @@ Pork,2021,8.6
 Pork,2022,8.7
 Pork,2023,-1.2
 Pork,2024,1.3
+Pork,2025,1.5
 Other meats,1974,3.1
 Other meats,1975,5.9
 Other meats,1976,5.9
@@ -407,6 +414,7 @@ Other meats,2021,2.9
 Other meats,2022,14.2
 Other meats,2023,4.5
 Other meats,2024,0.3
+Other meats,2025,1.5
 Poultry,1974,-5.1
 Poultry,1975,10.5
 Poultry,1976,-4.1
@@ -458,6 +466,7 @@ Poultry,2021,5.1
 Poultry,2022,14.6
 Poultry,2023,3.1
 Poultry,2024,0.8
+Poultry,2025,1.8
 Fish and seafood,1974,15.3
 Fish and seafood,1975,8.5
 Fish and seafood,1976,11.7
@@ -509,6 +518,7 @@ Fish and seafood,2021,5.4
 Fish and seafood,2022,9.1
 Fish and seafood,2023,0.3
 Fish and seafood,2024,-1.9
+Fish and seafood,2025,2
 Eggs,1974,0.4
 Eggs,1975,-1.8
 Eggs,1976,9.2
@@ -560,6 +570,7 @@ Eggs,2021,4.5
 Eggs,2022,32.2
 Eggs,2023,1.4
 Eggs,2024,8.5
+Eggs,2025,21.9
 Dairy products,1974,18.6
 Dairy products,1975,3.1
 Dairy products,1976,8.1
@@ -611,6 +622,7 @@ Dairy products,2021,1.4
 Dairy products,2022,12
 Dairy products,2023,4
 Dairy products,2024,-0.2
+Dairy products,2025,0.8
 Fats and oils,1974,41.9
 Fats and oils,1975,10.7
 Fats and oils,1976,-12.5
@@ -662,6 +674,7 @@ Fats and oils,2021,4.6
 Fats and oils,2022,18.5
 Fats and oils,2023,9
 Fats and oils,2024,2.4
+Fats and oils,2025,-0.8
 Fruits and vegetables,1974,16.5
 Fruits and vegetables,1975,3.1
 Fruits and vegetables,1976,2.6
@@ -713,6 +726,7 @@ Fruits and vegetables,2021,3.2
 Fruits and vegetables,2022,8.5
 Fruits and vegetables,2023,2.5
 Fruits and vegetables,2024,0.7
+Fruits and vegetables,2025,0.3
 Fresh fruits and vegetables,1974,7.8
 Fresh fruits and vegetables,1975,2.3
 Fresh fruits and vegetables,1976,2.4
@@ -764,6 +778,7 @@ Fresh fruits and vegetables,2021,3.3
 Fresh fruits and vegetables,2022,7.5
 Fresh fruits and vegetables,2023,0.8
 Fresh fruits and vegetables,2024,0.7
+Fresh fruits and vegetables,2025,0.3
 Fresh fruits,1974,8.7
 Fresh fruits,1975,6.8
 Fresh fruits,1976,-0.2
@@ -815,6 +830,7 @@ Fresh fruits,2021,5.5
 Fresh fruits,2022,7.9
 Fresh fruits,2023,0.7
 Fresh fruits,2024,0.4
+Fresh fruits,2025,1
 Fresh vegetables,1974,7.3
 Fresh vegetables,1975,-1.1
 Fresh vegetables,1976,4.3
@@ -866,6 +882,7 @@ Fresh vegetables,2021,1.1
 Fresh vegetables,2022,7
 Fresh vegetables,2023,0.9
 Fresh vegetables,2024,1
+Fresh vegetables,2025,-0.4
 Processed fruits and vegetables,1974,
 Processed fruits and vegetables,1975,
 Processed fruits and vegetables,1976,
@@ -917,6 +934,7 @@ Processed fruits and vegetables,2021,2.9
 Processed fruits and vegetables,2022,12
 Processed fruits and vegetables,2023,8
 Processed fruits and vegetables,2024,0.9
+Processed fruits and vegetables,2025,1.2
 Sugar and sweets,1974,52.4
 Sugar and sweets,1975,26.1
 Sugar and sweets,1976,-11.3
@@ -968,6 +986,7 @@ Sugar and sweets,2021,3
 Sugar and sweets,2022,10.4
 Sugar and sweets,2023,8.7
 Sugar and sweets,2024,3
+Sugar and sweets,2025,5.1
 Cereals and bakery products,1974,29.9
 Cereals and bakery products,1975,11.3
 Cereals and bakery products,1976,-2.2
@@ -1019,6 +1038,7 @@ Cereals and bakery products,2021,2.3
 Cereals and bakery products,2022,13
 Cereals and bakery products,2023,8.4
 Cereals and bakery products,2024,0.5
+Cereals and bakery products,2025,1
 Nonalcoholic beverages,1974,19.3
 Nonalcoholic beverages,1975,15
 Nonalcoholic beverages,1976,19.6
@@ -1070,6 +1090,7 @@ Nonalcoholic beverages,2021,2.8
 Nonalcoholic beverages,2022,11
 Nonalcoholic beverages,2023,7
 Nonalcoholic beverages,2024,2
+Nonalcoholic beverages,2025,3.8
 Other foods,1974,21.4
 Other foods,1975,12.8
 Other foods,1976,4.1
@@ -1121,3 +1142,4 @@ Other foods,2021,2.2
 Other foods,2022,12.7
 Other foods,2023,6.6
 Other foods,2024,0.6
+Other foods,2025,0.9

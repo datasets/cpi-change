@@ -1,9 +1,9 @@
 name: Update cpi-change data
 
 on:
-  # Schedule to run every year
+  # Schedule to run every year, after ERS publishes the previous year's annual figures (late January)
   schedule:
-    - cron: '0 0 1 1 *'
+    - cron: '0 6 15 2 *'
 
   # Run on push to main branch
   push:
@@ -58,6 +58,7 @@ jobs:
         git diff --quiet && echo "No changes to commit" || (
           git add data &&
           git commit -m "${{ env.CI_COMMIT_MESSAGE }}" &&
+          git pull --rebase origin main &&
           git push origin main
         )
       env:
